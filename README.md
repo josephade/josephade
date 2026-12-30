@@ -2,11 +2,13 @@
 
 **AI Engineer @ Flutter Entertainment | MSc Artificial Intelligence | Software Engineer**
 
-I'm an AI Engineer and Software Developer based in Dublin, Ireland, passionate about building intelligent, scalable and production-ready solutions that solve real-world problems.
+I'm an AI Engineer based in Dublin, Ireland, with a background in software engineering and financial services.
 
-With professional experience across financial services and AI engineering, my work focuses on the intersection of Artificial Intelligence, Machine Learning, Software Engineering and Intelligent Automation.
+My work focuses on AI agents, intelligent automation and system integration, with a particular interest in using AI to eliminate manual processes and improve how businesses operate.
 
-I'm currently pursuing an MSc in Artificial Intelligence, further developing my expertise in deep learning, optimisation algorithms, knowledge representation and applied machine learning.
+Outside of my professional work, I build end-to-end applications across conversational AI, machine learning and workflow automation.
+
+I'm currently pursuing an MSc in Artificial Intelligence at Munster Technological University, expanding my knowledge of deep learning, optimisation and applied machine learning.
 
 ## 💼 Professional Experience
 
